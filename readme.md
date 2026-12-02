@@ -1,0 +1,4 @@
+atm
+
+automated teller machine
+
